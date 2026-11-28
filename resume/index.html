@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vandhiyadevan Jayasooriyan | Resume | Full Stack Web & Platform Engineer</title>
+<meta name="description" content="Resume of Vandhiyadevan Jayasooriyan - Lead Software Analyst at Agilysys with 10+ years of experience in full stack web development, cloud & DevOps, CMS platforms, application security and AI engineering.">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://example.com/vandhiyadevan-resume.html">
+<meta property="og:title" content="Vandhiyadevan Jayasooriyan | Resume">
+<meta property="og:description" content="Resume of Vandhiyadevan Jayasooriyan - Lead Software Analyst at Agilysys with 10+ years of experience in full stack web development, cloud & DevOps, CMS platforms, application security and AI engineering.">
+<meta property="og:image" content="https://example.com/vandhiyadevan-profile-og.png">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://example.com/vandhiyadevan-resume.html">
+<meta property="twitter:title" content="Vandhiyadevan Jayasooriyan | Resume">
+<meta property="twitter:description" content="Resume of Vandhiyadevan Jayasooriyan - Lead Software Analyst at Agilysys with 10+ years of experience in full stack web development, cloud & DevOps, CMS platforms, application security and AI engineering.">
+<meta property="twitter:image" content="https://example.com/vandhiyadevan-profile-og.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  /* TOKENS */
+  :root {
+    --ink:         #231710;
+    --deep:        #3A2918;
+    --muted:       #72584A;
+    --faint:       #9E8272;
+    --faint-text:  #7B6355;
+    --clay:        #B86E3A;
+    --clay-light:  #D49068;
+    --pistachio:   #8BBF6E;
+    --pistachio-d: #6A9E50;
+    --sand:        #C8A882;
+    --cream:       #F4EFE6;
+    --parchment:   #EDE3D0;
+    --rule:        #D8CCBB;
+    --sidebar-bg:  #2E1E10;
+    --sidebar-txt: #F0E8DC;
+
+    --f-title: 'Archivo', sans-serif;
+    --f-body:  'Inter', sans-serif;
+  }
+
+  /* RESET */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  /* PAGE */
+  html, body {
+    width: 210mm;
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: var(--f-body);
+    font-size: 8.2pt;
+    line-height: 1.55;
+    font-weight: 400;
+  }
+
+  /* A4 page wrapper */
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    display: grid;
+    grid-template-columns: 64mm 1fr;
+    background: var(--cream);
+  }
+
+  /* SIDEBAR */
+  .sidebar {
+    background: var(--sidebar-bg);
+    padding: 7mm 6mm 7mm 7mm;
+    display: flex;
+    flex-direction: column;
+    gap: 5mm;
+    color: var(--sidebar-txt);
+    position: relative;
+  }
+
+  /* Subtle grid overlay */
+  .sidebar::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(210,181,144,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(210,181,144,0.03) 1px, transparent 1px);
+    background-size: 16mm 16mm;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Photo placeholder */
+  .photo-slot {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 3px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(200,168,130,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+  }
+
+  .photo-slot {
+    background-image: url('vandhiyadevan-profile.png');
+    background-size: 160% auto;
+    background-position: top center;
+    background-repeat: no-repeat;
+  }
+
+  .photo-initials {
+    font-family: var(--f-title);
+    font-size: 22pt;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--sand);
+    opacity: 0.6;
+  }
+
+  /* Sidebar section */
+  .s-block { position: relative; z-index: 1; }
+
+  .s-label {
+    font-family: var(--f-title);
+    font-size: 6pt;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--clay-light);
+    margin-bottom: 3mm;
+    padding-bottom: 1.5mm;
+    border-bottom: 1px solid rgba(139,191,110,0.18);
+  }
+
+  /* Contact */
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 2.5mm;
+    margin-bottom: 1.8mm;
+  }
+
+  .contact-icon {
+    color: var(--clay-light);
+    opacity: 0.7;
+    flex-shrink: 0;
+    margin-top: 0.5pt;
+  }
+
+  .contact-text {
+    font-family: var(--f-body);
+    font-size: 7.2pt;
+    font-weight: 400;
+    color: rgba(240,232,220,0.7);
+    line-height: 1.4;
+    word-break: break-all;
+  }
+
+  .contact-text a {
+    color: rgba(240,232,220,0.7);
+    text-decoration: none;
+  }
+
+  .contact-text a:hover {
+    color: var(--clay-light);
+  }
+
+  /* Skills */
+  .skill-row {
+    margin-bottom: 2.5mm;
+  }
+
+  .skill-name {
+    font-family: var(--f-title);
+    font-size: 7pt;
+    font-weight: 600;
+    color: rgba(240,232,220,0.85);
+    margin-bottom: 1mm;
+  }
+
+  .skill-bar-bg {
+    height: 2px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 1px;
+    overflow: hidden;
+  }
+
+  .skill-bar-fill {
+    height: 100%;
+    background: linear-gradient(to right, var(--clay), var(--pistachio));
+    border-radius: 1px;
+  }
+
+  /* Tools tags in sidebar */
+  .s-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5mm;
+  }
+
+  .s-tag {
+    font-family: var(--f-body);
+    font-size: 6.2pt;
+    font-weight: 400;
+    color: rgba(240,232,220,0.6);
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(200,168,130,0.12);
+    padding: 1mm 2mm;
+    border-radius: 1px;
+  }
+
+  /* Languages */
+  .lang-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.8mm;
+  }
+
+  .lang-name {
+    font-family: var(--f-title);
+    font-size: 7pt;
+    font-weight: 500;
+    color: rgba(240,232,220,0.8);
+  }
+
+  .lang-level {
+    font-family: var(--f-body);
+    font-size: 6.2pt;
+    color: var(--pistachio);
+    opacity: 0.85;
+  }
+
+  /* MAIN */
+  .main {
+    padding: 7mm 8mm 7mm 7mm;
+    display: flex;
+    flex-direction: column;
+    gap: 4.5mm;
+  }
+
+  /* Header */
+  /* .header { border-bottom: 1.25px solid var(--rule); padding-bottom: 4mm; } */
+
+  .name {
+    font-family: var(--f-title);
+    font-size: 22pt;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--deep);
+    line-height: 1.0;
+  }
+
+  .name-sub {
+    font-family: var(--f-title);
+    font-size: 22pt;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--clay);
+    line-height: 1.0;
+    display: inline;
+  }
+
+  .title-line {
+    font-family: var(--f-title);
+    font-size: 9.5pt;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 2mm;
+  }
+
+  .tag-line {
+    font-family: var(--f-body);
+    font-size: 7.6pt;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    color: var(--faint-text);
+    margin-top: 1mm;
+  }
+
+  /* Section heading */
+  .section { }
+
+  .section-head {
+    font-family: var(--f-title);
+    font-size: 7pt;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--clay);
+    margin-bottom: 2mm;
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+  }
+
+  .section-head::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, rgba(139,191,110,0.35), var(--rule));
+  }
+
+  /* Summary */
+  .summary-text {
+    font-family: var(--f-body);
+    font-size: 7.6pt;
+    font-weight: 400;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+
+  /* Experience */
+  .exp-item {
+    margin-bottom: 4mm;
+  }
+
+  .exp-item:last-child { margin-bottom: 0; }
+
+  .exp-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3mm;
+    margin-bottom: 0.8mm;
+  }
+
+  .exp-company {
+    font-family: var(--f-title);
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: var(--deep);
+    letter-spacing: -0.01em;
+  }
+
+  .exp-tenure {
+    font-family: var(--f-body);
+    font-size: 7pt;
+    font-weight: 400;
+    color: var(--faint-text);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .exp-role {
+    font-family: var(--f-title);
+    font-size: 7.6pt;
+    font-weight: 600;
+    color: var(--clay);
+    letter-spacing: 0.02em;
+    margin-bottom: 1.2mm;
+  }
+
+  .exp-desc {
+    font-family: var(--f-body);
+    font-size: 7.6pt;
+    font-weight: 400;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  .exp-progression {
+    font-family: var(--f-body);
+    font-size: 7pt;
+    font-weight: 500;
+    color: var(--clay);
+    margin-bottom: 1.2mm;
+  }
+
+  .exp-bullets {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .exp-bullets li {
+    font-family: var(--f-body);
+    font-size: 7.6pt;
+    font-weight: 400;
+    color: var(--muted);
+    line-height: 1.5;
+    position: relative;
+    padding-left: 3mm;
+    margin-bottom: 1mm;
+  }
+
+  .exp-bullets li:last-child { margin-bottom: 0; }
+
+  .exp-bullets li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 1.1mm;
+    height: 1.1mm;
+    border-radius: 50%;
+    background: var(--clay);
+  }
+
+  .skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5mm;
+  }
+
+  .skill-row {
+    font-family: var(--f-body);
+    font-size: 7.6pt;
+    font-weight: 400;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  .skill-row strong {
+    font-family: var(--f-title);
+    font-weight: 700;
+    color: var(--deep);
+  }
+
+  /* Degree highlight */
+  .degree-box {
+    background: linear-gradient(135deg, rgba(184,110,58,0.07), rgba(139,191,110,0.05));
+    border: 1px solid rgba(184,110,58,0.2);
+    border-left: 2.5px solid var(--pistachio);
+    border-radius: 2px;
+    padding: 3mm 4mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3mm;
+  }
+
+  .degree-main {}
+
+  .degree-label {
+    font-family: var(--f-title);
+    font-size: 6pt;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--clay);
+    margin-bottom: 1mm;
+  }
+
+  .degree-title {
+    font-family: var(--f-title);
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: var(--deep);
+    letter-spacing: -0.01em;
+    margin-bottom: 0.8mm;
+  }
+
+  .degree-sub {
+    font-family: var(--f-body);
+    font-size: 7pt;
+    color: var(--faint);
+    line-height: 1.5;
+  }
+
+  .degree-year {
+    font-family: var(--f-title);
+    font-size: 16pt;
+    font-weight: 800;
+    color: var(--clay);
+    letter-spacing: -0.02em;
+    opacity: 0.5;
+    flex-shrink: 0;
+  }
+
+  /* Awards */
+  .awards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2mm;
+  }
+
+  .award-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 2mm;
+  }
+
+  .award-dot {
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: var(--clay);
+    flex-shrink: 0;
+    margin-top: 3pt;
+    opacity: 0.6;
+  }
+
+  .award-text {
+    font-family: var(--f-body);
+    font-size: 7.2pt;
+    font-weight: 400;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  /* PRINT */
+  @media print {
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    html, body {
+      width: 210mm;
+      height: 297mm;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      page-break-after: always;
+    }
+
+    .sidebar,
+    .degree-box,
+    body,
+    .page,
+    .main,
+    .skill-bar-bg,
+    .skill-bar-fill,
+    .s-tag,
+    .award-dot {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  /* SCREEN PREVIEW */
+  @media screen {
+    body {
+      background: #C0B4A4;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .page {
+      box-shadow: 0 8px 40px rgba(0,0,0,0.25);
+    }
+
+    .print-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #B86E3A;
+      color: #F4EFE6;
+      border: none;
+      padding: 10px 20px;
+      font-family: 'Archivo', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(184,110,58,0.4);
+      transition: background 0.2s;
+      z-index: 100;
+    }
+
+    .print-btn:hover { background: #A05A28; }
+  }
+
+  @media print {
+    .print-btn { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()">&#9113; Print / Save PDF</button>
+
+<div class="page">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- Photo -->
+    <div class="photo-slot" role="img" aria-label="Vandhiyadevan Jayasooriyan"></div>
+
+    <!-- Contact -->
+    <div class="s-block">
+      <div class="contact-item">
+        <svg class="contact-icon" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span class="contact-text">Chennai, India</span>
+      </div>
+
+      <div class="contact-item">
+        <svg class="contact-icon" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .94h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.76-.76a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.42v1.5z"/></svg>
+        <span class="contact-text"><a href="tel:+919894453271">+91 98944 53271</a></span>
+      </div>
+
+      <div class="contact-item">
+        <svg class="contact-icon" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="contact-text"><a href="mailto:vandhiyadevansj@gmail.com">vandhiyadevansj@gmail.com</a></span>
+      </div>
+
+      <div class="contact-item">
+        <svg class="contact-icon" width="9" height="9" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        <span class="contact-text"><a href="https://linkedin.com/in/vandhiyadevan-j" target="_blank">linkedin.com/in/vandhiyadevan-j</a></span>
+      </div>
+
+      <div class="contact-item">
+        <svg class="contact-icon" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        <span class="contact-text"><a href="#" target="_blank">yourwebsite.com (placeholder)</a></span>
+      </div>
+    </div>
+
+    <!-- Core Skills -->
+    <div class="s-block">
+      <div class="s-label">Core Skills</div>
+
+      <div class="skill-row">
+        <div class="skill-name">Full Stack Development (WordPress, PHP, React)</div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:97%"></div></div>
+      </div>      
+      <div class="skill-row">
+        <div class="skill-name">User Interface Development</div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:99%"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-name">Application Security</div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:98%"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-name">Digital Analytics &amp; Marketing Ops</div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:80%"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-name">AI Engineering &amp; Automation</div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:85%"></div></div>
+      </div>    
+    </div>
+
+    <!-- Tools -->
+    <div class="s-block">
+      <div class="s-label">Tools &amp; Stack</div>
+      <div class="s-tags">
+        <span class="s-tag">WordPress</span>
+        <span class="s-tag">PHP</span>
+        <span class="s-tag">React</span>
+        <span class="s-tag">JavaScript</span>
+        <span class="s-tag">Tailwind &amp; Bootstrap</span>
+        <span class="s-tag">MySQL</span>
+        <span class="s-tag">PostgreSQL</span>
+        <span class="s-tag">Azure &amp; AWS</span>
+        <span class="s-tag">Docker</span>
+        <span class="s-tag">CI/CD</span>
+        <span class="s-tag">Nginx</span>
+        <span class="s-tag">Dynatrace</span>
+        <span class="s-tag">Sonarqube &amp; Arnica</span>
+        <span class="s-tag">GTM </span>
+        <span class="s-tag">Google Analytics</span>
+        <span class="s-tag">HubSpot</span>
+        <span class="s-tag">Marketo</span>
+        <span class="s-tag">MCP</span>
+        <span class="s-tag">Claude Code</span>
+        <span class="s-tag">GitHub Copilot</span>
+        
+        <span class="s-tag">REST &amp; GraphQL APIs</span>
+        
+      </div>
+    </div>
+
+    <!-- Recognition -->
+    <div class="s-block">
+      <div class="s-label">Recognition</div>
+      <div style="display:flex;flex-direction:column;gap:2mm;">
+        <!-- <div class="contact-item">
+          <div style="width:5px;height:5px;border-radius:50%;background:var(--pistachio);flex-shrink:0;margin-top:3pt;opacity:0.75;"></div>
+          <span class="contact-text">Spotlight Award &nbsp;&middot;&nbsp; Agilysys</span>
+        </div>
+        <div class="contact-item">
+          <div style="width:5px;height:5px;border-radius:50%;background:var(--pistachio);flex-shrink:0;margin-top:3pt;opacity:0.75;"></div>
+          <span class="contact-text">Extra Mile Award &nbsp;&middot;&nbsp; Agilysys</span>
+        </div> -->
+        <div class="contact-item">
+          <div style="width:5px;height:5px;border-radius:50%;background:var(--pistachio);flex-shrink:0;margin-top:3pt;opacity:0.75;"></div>
+          <span class="contact-text">Team Player Award &nbsp;&middot;&nbsp; Agilysys</span>
+        </div>
+        <div class="contact-item">
+          <div style="width:5px;height:5px;border-radius:50%;background:var(--pistachio);flex-shrink:0;margin-top:3pt;opacity:0.75;"></div>
+          <span class="contact-text">Prime Perfection Award &nbsp;&middot;&nbsp; Agilysys</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="s-block">
+      <div class="s-label">Education</div>
+      <div style="display:flex;flex-direction:column;gap:3mm;">
+        <div style="display:flex;flex-direction:column;gap:1.5mm;">
+          <div class="contact-text" style="font-weight:600;opacity:0.95;">B.Tech, Information Technology</div>
+          <div class="contact-text" style="font-size:7pt;opacity:0.8;">SVCE, Anna University &nbsp;&middot;&nbsp; 2010 - 2014</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Languages -->
+    <div class="s-block">
+      <div class="s-label">Languages</div>
+      <div class="lang-row">
+        <div class="lang-name">English</div>
+        <div class="lang-level">Professional</div>
+      </div>
+      <div class="lang-row">
+        <div class="lang-name">Tamil</div>
+        <div class="lang-level">Native</div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="name">
+        Vandhiyadevan
+        <span class="name-sub">Jayasooriyan</span>
+      </div>
+      <div class="title-line">Senior Full Stack Web &amp; Platform Engineer</div>
+      <div class="tag-line">Enterprise Web &amp; Headless CMS Architecture &nbsp;&middot;&nbsp; API Integration &nbsp;&middot;&nbsp; Cloud Infrastructure &nbsp;&middot;&nbsp; AI Engineering &amp; Automation</div>
+    </div>
+
+    <!-- Summary -->
+    <div class="section">
+      <div class="section-head">Profile</div>
+      <p class="summary-text">
+        Full Stack Web &amp; Platform Engineer with 12+ years of experience designing, building and managing enterprise websites and web applications. Strong expertise in WordPress, headless CMS, PHP, React, cloud infrastructure, application security, DevOps, performance engineering and digital analytics. Also experienced in building internal business applications and AI-powered solutions, including autonomous agents and workflow automation. Focused on delivering secure, scalable and maintainable platforms that solve business problems.
+      </p>
+    </div>
+
+    <!-- Technical Skills -->
+    <!-- <div class="section">
+      <div class="section-head">Technical Skills</div>
+      <div class="skills-list">
+        <div class="skill-row"><strong>Frontend &amp; Backend:</strong> JavaScript, TypeScript, React, PHP, HTML5, CSS3, jQuery, MySQL, PostgreSQL, REST APIs, GraphQL</div>
+        <div class="skill-row"><strong>CMS &amp; Web Platforms:</strong> WordPress, Custom Themes &amp; Plugins, Headless CMS, Contentful, Strapi, Shopify, Page Builders, Sitecore Migration</div>
+        <div class="skill-row"><strong>Cloud &amp; DevOps:</strong> Microsoft Azure, AWS, Docker, CI/CD, Azure DevOps, Deployment Automation, Git, Apache, Nginx, Azure Storage, CDN</div>
+        <div class="skill-row"><strong>Security &amp; Monitoring:</strong> Web Application Security, Firewall Configuration, Web Application Firewall (WAF), Brute-Force Protection, Multi-Factor Authentication (MFA), HTTPS/TLS, Custom Authentication &amp; Login Systems, Secure Database Design, Sentry, LaunchDarkly, Feature Flags, Smart Alerting, Error Logging &amp; Debugging</div>
+        <div class="skill-row"><strong>Analytics &amp; Marketing:</strong> Google Tag Manager, Google Analytics, PostHog, Microsoft Clarity, HubSpot, Marketo, Data Instrumentation, Conversion Tracking</div>
+        <div class="skill-row"><strong>AI &amp; Automation:</strong> Claude Code, GitHub Copilot, LLMs, MCP, Autonomous AI Agents, AI-Assisted Development, Custom Skills &amp; Connectors, Guardrails, Context Engineering, Token Management, Model Selection</div>
+        <div class="skill-row"><strong>Performance &amp; Engineering:</strong> Core Web Vitals, Google PageSpeed Insights, SEO, WCAG Accessibility, Responsive Design, Design Systems, UI Component Libraries, Custom Widgets, Reusable UI Components, Code Reviews, JIRA</div>
+        <div class="skill-row"><strong>Database &amp; Integrations:</strong> MySQL, PostgreSQL, Custom Database Tables, Payment Gateway Integration, REST API Integration, Database Design &amp; Optimization</div>
+      </div>
+    </div> -->
+
+    <!-- Experience -->
+    <div class="section">
+      <div class="section-head">Experience</div>
+
+      <!-- Agilysys -->
+      <div class="exp-item">
+        <div class="exp-top">
+          <div class="exp-company">Agilysys</div>
+          <div class="exp-tenure">July 2020 to Present &nbsp;&middot;&nbsp; Chennai, India</div>
+        </div>
+        <div class="exp-role">Lead Software Analyst</div>
+        <div class="exp-progression">Career Progression: Software Analyst &rarr; Lead Software Analyst</div>
+        <ul class="exp-bullets">
+          <li>Led three complete enterprise website revamps using WordPress, React, JavaScript and PHP, delivering responsive, scalable web experiences.</li>
+          <li>Developed custom WordPress themes, plugins, page builder frameworks and reusable UI components to support enterprise website requirements.</li>
+          <li>Built headless CMS solutions using WordPress, Contentful and Strapi, integrating content through REST APIs and GraphQL.</li>
+          <li>Contributed to the migration from Sitecore to WordPress, modernising content structures and rebuilding frontend experiences.</li>
+          <li>Worked across frontend and backend application development, using JavaScript, TypeScript, React and PHP, alongside MySQL and PostgreSQL for database-driven functionality and integrations.</li>
+          <li>Managed application deployments across Azure and AWS, including Azure Storage, CDN-based media delivery and Apache-to-Nginx migration.</li>
+          <li>Implemented application security measures including firewall protection, WAF, brute-force protection, MFA, HTTPS/TLS and custom WordPress security controls.</li>
+          <li>Improved website load times from approximately 10 seconds to 2 seconds and increased Google PageSpeed Insights Best Practices scores from 70 to 99, supporting websites with 50,000+ monthly visitors.</li>
+          <li>Introduced Dynatrace tracking, Site 24/7 monitoring, feature management and proactive alerting, eliminating website downtime and saving approximately 40 hours of on-call effort.</li>
+          <li>Integrated Google Analytics, Google Tag Manager, PostHog, Microsoft Clarity, HubSpot and Marketo for analytics, marketing and conversion tracking.</li>
+          <li>Built internal business applications and AI-powered workflows using Claude Code, GitHub Copilot and MCP, including autonomous agents, custom skills, connectors and guardrails.</li>
+          <li>Contributed to technical architecture, code reviews, sprint planning and mentoring, working closely with product, UX, engineering and business teams.</li>
+        </ul>
+      </div>
+
+      <!-- Hostnet Media -->
+      <div class="exp-item">
+        <div class="exp-top">
+          <div class="exp-company">Hostnet Media Inc</div>
+          <div class="exp-tenure">January 2016 to June 2020 &nbsp;&middot;&nbsp; Toronto, Canada (Remote)</div>
+        </div>
+        <div class="exp-role">Frontend Web Developer</div>
+        <ul class="exp-bullets">
+          <li>Developed 50+ responsive websites, e-commerce platforms and custom web solutions for international clients across multiple industries.</li>
+          <li>Built custom WordPress themes, plugins and Shopify stores using PHP, JavaScript, HTML and CSS.</li>
+          <li>Integrated third-party APIs, services and marketing platforms to support client requirements and business workflows.</li>
+          <li>Improved website usability, performance, SEO and cross-browser compatibility while working directly with clients on technical requirements and project delivery.</li>
+        </ul>
+      </div>
+
+      <!-- Freelance -->
+      <div class="exp-item">
+        <div class="exp-top">
+          <div class="exp-company">Freelance Web Developer</div>
+          <div class="exp-tenure">June 2014 to June 2016 &nbsp;&middot;&nbsp; Independent / Project-Based</div>
+        </div>
+        <div class="exp-role">Web Developer</div>
+        <ul class="exp-bullets">
+          <li>Designed and developed 10+ websites for startups using WordPress and Shopify, handling projects from initial requirements through development and deployment.</li>
+          <li>Customised themes, built responsive layouts, configured CMS functionality and implemented e-commerce platforms.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Credits -->
+    <!-- <div style="text-align: center; margin-top: 4mm; padding-top: 4mm; border-top: 1px solid var(--rule); font-size: 6pt; color: var(--faint); font-family: var(--f-body);">
+      Made in Chennai, India
+    </div> -->
+
+  </main>
+
+</div>
+
+</body>
+</html>
